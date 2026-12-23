@@ -2,6 +2,13 @@
 
 Painel ao vivo da Amazônia: fogo, fumaça, previsão, animais, clima, solo e mar. Python no servidor, mapa escuro no navegador, sem chave de API.
 
+<img width="1902" height="893" alt="image" src="https://github.com/user-attachments/assets/128e3933-05f9-48a3-bd38-850c296faee1" />
+
+<img width="1907" height="892" alt="image" src="https://github.com/user-attachments/assets/9e9a5453-e59b-408a-ae44-6f1b77fe1459" />
+
+<img width="1901" height="859" alt="image" src="https://github.com/user-attachments/assets/1ac29b76-61c6-4010-9fb0-c0812a5c4470" />
+<img width="1905" height="897" alt="image" src="https://github.com/user-attachments/assets/102bcc90-c8c1-41d6-ac6f-2d7c9184cb5e" />
+
 ## Rodar
 
 ```bash
@@ -35,6 +42,8 @@ Clique em "x de y fontes", no topo do painel, para ver a situação de cada uma.
 - Sedes de municípios: kelvins/municipios-brasileiros
 
 Confira a licença de cada fonte antes de uso comercial. O método do Risco de Fogo do INPE é CC BY-NC.
+<img width="959" height="776" alt="image" src="https://github.com/user-attachments/assets/b28adbf0-1e15-4d23-b39d-8d1feadc9f85" />
+
 
 ## Modelos
 
