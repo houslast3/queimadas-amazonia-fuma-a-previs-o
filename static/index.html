@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Vigia: Amazônia ao vivo</title>
+<meta name="description" content="Queimadas, fumaça, vento, solo, mar e animais rastreados por satélite na Amazônia e no Brasil, com dados públicos em tempo quase real.">
+<meta name="theme-color" content="#0d1211">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23151c1a'/%3E%3Cpath d='M12 4c.6 3.2 4.8 5 4.8 10a4.8 4.8 0 0 1-9.6 0c0-1.9.9-3.1 1.8-4.1.2 1.3.8 2.1 1.6 2.500C10.3 9.5 10.5 6.5 12 4Z' fill='%23ff9a3d'/%3E%3C/svg%3E">
+<link rel="preload" href="/static/vendor/rh-text.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/vendor/maplibre-gl.css">
+<link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body>
+<div id="map" role="application" aria-label="Mapa ao vivo"></div>
+<aside id="panel" aria-label="Painel">
+  <button id="grab" aria-label="Expandir ou recolher painel"><span></span></button>
+  <header><h1>Vigia</h1><p id="live" role="status">Conectando às fontes…</p></header>
+  <nav id="modes" aria-label="Temas"></nav>
+  <div id="content"></div>
+</aside>
+<aside id="inspector" aria-label="Detalhes" hidden></aside>
+<div id="tools"></div>
+<div id="layers" class="pop" hidden></div>
+<div id="legend" aria-live="off"></div>
+<section id="timeline" aria-label="Linha do tempo"></section>
+<div id="tip" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/static/vendor/maplibre-gl.js"></script>
+<script type="module" src="/static/js/app.js"></script>
+</body>
+</html>

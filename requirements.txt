@@ -1,0 +1,9 @@
+aiohttp>=3.9
+beautifulsoup4>=4.12
+imagecodecs>=2024.1
+numpy>=1.26
+pandas>=2.1
+scikit-image>=0.22
+scikit-learn>=1.4
+scipy>=1.11
+tifffile>=2024.1
